@@ -1,0 +1,42 @@
+.header-container {
+  width: 45%;
+  position: relative;
+  left: 50%;
+  transform: translateX(-50%);
+  height: 200px;
+  background-color: aliceblue;
+  border-bottom: 2px solid gainsboro;
+}
+.header-title {
+  font-family: "Lato", sans-serif;
+  font-weight: 700;
+  font-style: normal;
+  font-size: 30px;
+  text-align: center;
+  top: 30px;
+  position: relative;
+}
+.header-nav-container {
+  width: 100%;
+  height: 30px;
+  display: flex;
+  position: absolute;
+  bottom: 0px;
+  font-family: "Lato", sans-serif;
+  font-weight: 600;
+  font-style: normal;
+  font-size: 15px;
+}
+.nav-element {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 33%;
+  height: 100%;
+  justify-content: center;
+  gap: 20px;
+}
+.link-element {
+  text-decoration: none;
+  color: inherit;
+}

@@ -1,0 +1,57 @@
+.active-container {
+  width: 45%;
+  height: auto;
+  background-color: antiquewhite;
+  position: relative;
+  left: 50%;
+  transform: translateX(-50%);
+  padding: 15px 30px 30px 30px;
+}
+.active-add {
+  display: flex;
+  gap: 10px;
+  align-content: center;
+  margin-bottom: 20px;
+}
+.active-input {
+  border: 1px solid rgb(158, 158, 158);
+  height: 30px;
+  padding: 20px 20px 20px 10px;
+  color: grey;
+  font-family: "Lato", sans-serif;
+  font-weight: 600;
+  font-style: normal;
+  font-size: 15px;
+  border-radius: 5px;
+  width: 500px;
+}
+.active-input:focus {
+  outline: none;
+}
+.active-add button {
+  width: 80px;
+  height: 40px;
+  border: none;
+  border-radius: 5px;
+  background-color: hsl(209, 100%, 50%);
+  color: white;
+  font-family: "Lato", sans-serif;
+  font-weight: 600;
+  font-style: normal;
+  font-size: 12px;
+  transition: active ease-out 1s;
+}
+.active-add button:active {
+  transform: translateY(15%);
+  background-color: hsl(209, 100%, 20%);
+}
+.active-add button:hover {
+  background-color: hsl(209, 100%, 45%);
+}
+.active-task-container {
+  width: 100%;
+  height: fit-content;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
